@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Administração de Notícias</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="historia.html">História</a>
+        <a href="admin.html">Admin</a>
+        <a href="referencias.html">Referências</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Publicar Notícia</h2>
+
+    <label>Título:</label><br>
+    <input id="titulo"><br><br>
+
+    <label>Tema:</label><br>
+    <input id="tema"><br><br>
+
+    <label>Texto:</label><br>
+    <textarea id="texto"></textarea><br><br>
+
+    <button onclick="salvarNoticia()">Salvar</button>
+    <p id="msg"></p>
+</main>
+
+<footer>
+    © 2025 - Colégio Ângelo Gusso
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(#b8d8ff, #e8f1ff); /* Fundo simples e bonito */
+}
+
+header {
+    background: #1b4d89;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffeb3b;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #1b4d89;
+}
+
+.noticia {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #1b4d89;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #0003; /* sombrazinha simples */
+}
+
+footer {
+    text-align: center;
+    background: #1b1b1b;
+    color: white;
+    padding: 12px;
+    margin-top: 30px;
+}
